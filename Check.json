@@ -1,0 +1,2123 @@
+[
+  {
+    "SESSION": "Run #1 | 2026-04-30 19:17:56",
+    "TARGET": "[246-2] => https://aanthuys.nl | TOKEN: b3cf719fc729d8442a266bae4eaa4c9f",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Vulkan 1.3.128 (Adreno (TM) 750), Qualcomm Technologies Inc. Adreno Vulkan Driver | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 20% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #2 | 2026-04-30 19:19:52",
+    "TARGET": "[10-2] => https://fpcm.com.mx | TOKEN: 394aec5e24491210e1a58f38e798d15f",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Vulkan 1.3.128 (Adreno (TM) 750), Qualcomm Technologies Inc. Adreno Vulkan Driver | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 22% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #3 | 2026-04-30 19:21:21",
+    "TARGET": "[10-2] => https://fpcm.com.mx | TOKEN: c0040468333affe3ff997961b9f56adc",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Vulkan 1.3.128 (Adreno (TM) 750), Qualcomm Technologies Inc. Adreno Vulkan Driver | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 23% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #4 | 2026-04-30 19:25:15",
+    "TARGET": "[28-2] => https://fpcm.com.mx | TOKEN: 94deb6df41f5b7b75008f7074cf58f74",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #5 | 2026-04-30 19:27:09",
+    "TARGET": "[156-2] => https://nk88.poker | TOKEN: 6e738ff32339250a5fd5f7fa00161c1b",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #6 | 2026-04-30 19:27:55",
+    "TARGET": "[43-2] => https://fpcm.com.mx | TOKEN: 6d5cd8f0f75151a4e4206569dd8f21dd",
+    "DEVICE": "PC Desktop | Windows | Trình duyệt: Brave",
+    "SCREEN_GPU": "Màn hình: 1280x800 | GPU: NVIDIA GeForce RTX 2060 | Adblock: Có",
+    "NETWORK": "VPN/Proxy: Không (Mạng sạch an toàn) | Pin: 100%"
+  },
+  {
+    "SESSION": "Run #7 | 2026-04-30 19:28:31",
+    "TARGET": "[43-2] => https://fpcm.com.mx | TOKEN: caf11153c0bb39838d498cdcfcfcdd3c",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #8 | 2026-04-30 19:30:23",
+    "TARGET": "[10-2] => https://fpcm.com.mx | TOKEN: 3705c61a3138b55217b5793423e9d635",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #9 | 2026-04-30 19:32:25",
+    "TARGET": "[17-2] => https://fpcm.com.mx | TOKEN: fafdd307976eb5d66eaf23d05cc1103f",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #10 | 2026-04-30 19:34:25",
+    "TARGET": "[156-2] => https://nk88.poker | TOKEN: 9e0923e548f9d83baf79b29a3975079f",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #11 | 2026-04-30 19:36:08",
+    "TARGET": "[246-2] => https://aanthuys.nl | TOKEN: 4a67a4a508aceeaba77723f45197af69",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #12 | 2026-04-30 19:38:30",
+    "TARGET": "[211-2] => https://ok9-ok99.com | TOKEN: dfa9ba1ec9c06bbba42ccac274967f22",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #13 | 2026-04-30 19:40:22",
+    "TARGET": "[246-2] => https://aanthuys.nl | TOKEN: b90ca70828909c1ddbb1d321fd67a93a",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #14 | 2026-04-30 19:46:29",
+    "TARGET": "[156-2] => https://nk88.poker | TOKEN: 5fa22d7b249fd3db3786fcd3623eaabb",
+    "DEVICE": "Samsung (SM-S931B) | Android 15 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 30% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #15 | 2026-04-30 19:48:41",
+    "TARGET": "[210-3] => https://33win3386.com | TOKEN: f4f88924642ce55c8b53794d13b91ad3",
+    "DEVICE": "Samsung (SM-S931B) | Android 15 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 30% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #16 | 2026-04-30 19:50:48",
+    "TARGET": "[17-2] => https://fpcm.com.mx | TOKEN: d67d1ba6188e75609b4264ee645e9db5",
+    "DEVICE": "Samsung (SM-S931B) | Android 15 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 30% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #17 | 2026-04-30 19:52:43",
+    "TARGET": "[43-2] => https://fpcm.com.mx | TOKEN: 0498d20fdbd85092ce3d11870a8052c8",
+    "DEVICE": "Samsung (SM-S931B) | Android 15 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 30% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #18 | 2026-04-30 19:54:37",
+    "TARGET": "[28-2] => https://fpcm.com.mx | TOKEN: 69f0eaae44a2905dd1583f7f5504e204",
+    "DEVICE": "Samsung (SM-S931B) | Android 15 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 30% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #19 | 2026-04-30 19:56:32",
+    "TARGET": "[236-2] => https://tt88-mobile.app | TOKEN: 51a4b9c823552f87e27f71100e48f86e",
+    "DEVICE": "Samsung (SM-S931B) | Android 15 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 30% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #20 | 2026-04-30 19:58:24",
+    "TARGET": "[246-2] => https://aanthuys.nl | TOKEN: 12a981442f72247e00ee946fdc5c4da8",
+    "DEVICE": "Samsung (SM-S931B) | Android 15 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 30% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #21 | 2026-04-30 20:18:49",
+    "TARGET": "[228-2] => https://webpage.radio.am | TOKEN: 4ad78fd668ed2835655e47758e334169",
+    "DEVICE": "Samsung (SM-S931B) | Android 15 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 29% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #22 | 2026-04-30 20:20:31",
+    "TARGET": "[246-2] => https://aanthuys.nl | TOKEN: 3985c075a9f56f92c7b076f9b67f04bc",
+    "DEVICE": "Samsung (SM-S931B) | Android 15 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 29% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #23 | 2026-04-30 20:22:24",
+    "TARGET": "[246-2] => https://aanthuys.nl | TOKEN: 6fd369f2ec9eb20b757b62ec8eff67df",
+    "DEVICE": "Samsung (SM-S931B) | Android 15 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 28% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #24 | 2026-04-30 21:30:20",
+    "TARGET": "[211-2] => https://ok9-ok99.com | TOKEN: 8015defd83ba8837743d4b874bb94f9d",
+    "DEVICE": "Samsung (SM-S931B) | Android 15 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 11% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #25 | 2026-04-30 21:34:13",
+    "TARGET": "[228-2] => https://webpage.radio.am | TOKEN: e6d5b63002e4783211ba95ab7f1e4a44",
+    "DEVICE": "Samsung (SM-S931B) | Android 15 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 11% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #26 | 2026-04-30 21:39:56",
+    "TARGET": "[228-2] => https://webpage.radio.am | TOKEN: 0360066168e77c848c522138312db99b",
+    "DEVICE": "Samsung (SM-S931B) | Android 15 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 13% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #27 | 2026-04-30 21:41:53",
+    "TARGET": "[228-2] => https://webpage.radio.am | TOKEN: c3992f612e890ccca9fa55b2bbab2087",
+    "DEVICE": "Samsung (SM-S931B) | Android 15 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 13% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #28 | 2026-04-30 21:43:40",
+    "TARGET": "[211-2] => https://ok9-ok99.com | TOKEN: 9a237fc85e80936b8dabff407637aa09",
+    "DEVICE": "Samsung (SM-S931B) | Android 15 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 13% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #29 | 2026-04-30 21:45:41",
+    "TARGET": "[228-2] => https://webpage.radio.am | TOKEN: 92fd94cd7fae82252a6bac8700c3f4a3",
+    "DEVICE": "Samsung (SM-S931B) | Android 15 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 14% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #30 | 2026-04-30 21:48:20",
+    "TARGET": "[228-2] => https://webpage.radio.am | TOKEN: 28b0390e180a23612f86fe0012830d7c",
+    "DEVICE": "Samsung (SM-S931B) | Android 15 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 15% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #31 | 2026-04-30 21:52:36",
+    "TARGET": "[228-2] => https://webpage.radio.am | TOKEN: d1aeeea4267d1920d2fee3d9f59fc076",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 16% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #32 | 2026-04-30 21:54:50",
+    "TARGET": "[228-2] => https://webpage.radio.am | TOKEN: a5809c3715960ff6aa25654f68a4c2cd",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 17% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #33 | 2026-04-30 21:56:31",
+    "TARGET": "[211-2] => https://ok9-ok99.com | TOKEN: d36c6662cca201e7841e7061f659d1a3",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 17% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #34 | 2026-04-30 21:58:43",
+    "TARGET": "[228-2] => https://webpage.radio.am | TOKEN: 26164a06bfa6d56d663a8ba099e8b98c",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 18% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #35 | 2026-05-01 17:39:36",
+    "TARGET": "[10-2] => https://fpcm.com.mx | TOKEN: d53bcf8c3acf58899c858dfc7611bcba",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 88% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #36 | 2026-05-01 17:40:57",
+    "TARGET": "[28-2] => https://fpcm.com.mx | TOKEN: 35625d575b4aae87fecd4379c1475331",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 88% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #37 | 2026-05-01 17:43:52",
+    "TARGET": "[152-2] => https://tradecalc.in.net | TOKEN: a4330989274fd18063fc576e2421be81",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Vulkan 1.3.128 (Adreno (TM) 750), Qualcomm Technologies Inc. Adreno Vulkan Driver | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 87% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #38 | 2026-05-01 17:46:56",
+    "TARGET": "[217-3] => https://xn---23-6cddl5cfwf8ax8b.ru.com/ | TOKEN: 74ddf44e6889d4e75b1512188bf18038",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Vulkan 1.3.128 (Adreno (TM) 750), Qualcomm Technologies Inc. Adreno Vulkan Driver | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 86% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #39 | 2026-05-01 17:48:40",
+    "TARGET": "[210-3] => https://33win3386.com | TOKEN: a036f20047aae47fd898decfe2250f79",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Vulkan 1.3.128 (Adreno (TM) 750), Qualcomm Technologies Inc. Adreno Vulkan Driver | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 86% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #40 | 2026-05-01 17:51:26",
+    "TARGET": "[125-2] => https://innoglow.za.com | TOKEN: b30300dfd5da17331b41d0888adb79b3",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Vulkan 1.3.128 (Adreno (TM) 750), Qualcomm Technologies Inc. Adreno Vulkan Driver | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 86% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #41 | 2026-05-01 17:57:59",
+    "TARGET": "[7-2] => https://m.gamebaidoithuong.toys | TOKEN: d53fed598de0a5cce67c7853ecba85dc",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Vulkan 1.3.128 (Adreno (TM) 750), Qualcomm Technologies Inc. Adreno Vulkan Driver | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 84% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #42 | 2026-05-01 18:01:16",
+    "TARGET": "[3-2] => https://mmoo-app.info | TOKEN: b0193da08bb97ea34777bd4da59a65ed",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Vulkan 1.3.128 (Adreno (TM) 750), Qualcomm Technologies Inc. Adreno Vulkan Driver | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 83% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #43 | 2026-05-01 20:41:14",
+    "TARGET": "[16-2] => https://98WINvvy.com | TOKEN: d7e2c42d852d91541438c94e85a50928",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Vulkan 1.3.128 (Adreno (TM) 750), Qualcomm Technologies Inc. Adreno Vulkan Driver | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 55% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #44 | 2026-05-01 20:43:55",
+    "TARGET": "[14-2] => https://soiuf9s.za.com | TOKEN: 6462c718f46b4ed2e18556b726a05433",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Vulkan 1.3.128 (Adreno (TM) 750), Qualcomm Technologies Inc. Adreno Vulkan Driver | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 55% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #45 | 2026-05-01 20:45:40",
+    "TARGET": "[16-2] => https://98WINvvy.com | TOKEN: f0017c2a000a009805f0f59cca06e324",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Vulkan 1.3.128 (Adreno (TM) 750), Qualcomm Technologies Inc. Adreno Vulkan Driver | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 54% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #46 | 2026-05-01 20:48:15",
+    "TARGET": "[143-2] => https://fnkbv.za.com | TOKEN: 6c620b6cf534b922c3828881b4160356",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Vulkan 1.3.128 (Adreno (TM) 750), Qualcomm Technologies Inc. Adreno Vulkan Driver | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 54% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #47 | 2026-05-01 20:49:46",
+    "TARGET": "[143-2] => https://fnkbv.za.com | TOKEN: faa76603e2cfd8efb3f70e73d9c198af",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Vulkan 1.3.128 (Adreno (TM) 750), Qualcomm Technologies Inc. Adreno Vulkan Driver | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 53% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #48 | 2026-05-01 20:51:50",
+    "TARGET": "[210-3] => https://33win3386.com | TOKEN: cf696f290b977733075e9f7ab4efe48a",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Vulkan 1.3.128 (Adreno (TM) 750), Qualcomm Technologies Inc. Adreno Vulkan Driver | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 53% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #49 | 2026-05-01 20:55:19",
+    "TARGET": "[210-3] => https://33win3386.com | TOKEN: 995901d36c15c8c509c27f903e782183",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Vulkan 1.3.128 (Adreno (TM) 750), Qualcomm Technologies Inc. Adreno Vulkan Driver | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 51% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #50 | 2026-05-01 20:57:21",
+    "TARGET": "[210-3] => https://33win3386.com | TOKEN: 180ae8dc2a171d5e32d4f8e6b74c7296",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Vulkan 1.3.128 (Adreno (TM) 750), Qualcomm Technologies Inc. Adreno Vulkan Driver | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 51% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #51 | 2026-05-01 20:59:06",
+    "TARGET": "[244-2] => https://gk88-giftcodes.ink | TOKEN: 4f2c59b9387c3b4f8f7a99933caf5e42",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Vulkan 1.3.128 (Adreno (TM) 750), Qualcomm Technologies Inc. Adreno Vulkan Driver | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 51% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #52 | 2026-05-01 21:01:29",
+    "TARGET": "[210-3] => https://33win3386.com | TOKEN: dd96290be7821f500684426114db00e1",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Vulkan 1.3.128 (Adreno (TM) 750), Qualcomm Technologies Inc. Adreno Vulkan Driver | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 50% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #53 | 2026-05-01 21:04:37",
+    "TARGET": "[14-2] => https://soiuf9s.za.com | TOKEN: 4413cb09accefe9c4431cd07e1b56d68",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #54 | 2026-05-01 21:06:19",
+    "TARGET": "[244-2] => https://gk88-giftcodes.ink | TOKEN: 754423baff2f7b0deed6836c93d040b4",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #55 | 2026-05-01 21:08:40",
+    "TARGET": "[16-2] => https://98WINvvy.com | TOKEN: 20772edf656577756080fa15a4eb623e",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #56 | 2026-05-01 21:26:51",
+    "TARGET": "[143-2] => https://fnkbv.za.com | TOKEN: b2b118e6c090298d75127d2ab3b42d61",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #57 | 2026-05-01 21:29:55",
+    "TARGET": "[71-2] => https://saaspursuit.io | TOKEN: e20179494ed252b10fb60ed9c39f52b2",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #58 | 2026-05-01 21:31:47",
+    "TARGET": "[210-3] => https://33win3386.com | TOKEN: 4edf5f1a3bae73162d1ec195bc6523fa",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #59 | 2026-05-01 21:33:29",
+    "TARGET": "[210-3] => https://33win3386.com | TOKEN: 3c13be9b94273465d758b1aaa29cb76b",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #60 | 2026-05-01 21:38:23",
+    "TARGET": "[210-3] => https://33win3386.com | TOKEN: c90159a3b883e5d330b62e6198f36f71",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #61 | 2026-05-01 22:24:59",
+    "TARGET": "[210-3] => https://33win3386.com | TOKEN: c93ef8b875c4c633d7d0e54295a935bc",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #62 | 2026-05-01 22:31:44",
+    "TARGET": "[210-3] => https://33win3386.com | TOKEN: a064a141c7fb984d2b720f64def40325",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 31% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #63 | 2026-05-01 22:34:19",
+    "TARGET": "[210-3] => https://33win3386.com | TOKEN: 0b8badcfdcff7106550f6fdf8e102fd7",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 30% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #64 | 2026-05-01 22:36:57",
+    "TARGET": "[244-2] => https://gk88-giftcodes.ink | TOKEN: 73ec2c9653371bdb13794374b8ebc5f6",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 30% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #65 | 2026-05-01 22:46:58",
+    "TARGET": "[210-3] => https://33win3386.com | TOKEN: 07774ad7d78b8d36d28799354e0fa613",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 26% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #66 | 2026-05-02 15:16:23",
+    "TARGET": "[136-2] => https://kandikids.io | TOKEN: 1c9331f90ecc270b6f069cd1dcd2d80c",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Microsoft Basic Render Driver | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #67 | 2026-05-02 15:18:09",
+    "TARGET": "[152-2] => https://tradecalc.in.net | TOKEN: 258d70219d4109272b7691a85e31d61d",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Microsoft Basic Render Driver | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #68 | 2026-05-02 15:19:45",
+    "TARGET": "[152-2] => https://tradecalc.in.net | TOKEN: 3fee04b527b8090a808452e514fe0a76",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Microsoft Basic Render Driver | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #69 | 2026-05-02 15:23:37",
+    "TARGET": "[218-2] => https://nux.us.com | TOKEN: 8a6f017f8b2d776d2811d2a6fb9e76d8",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Microsoft Basic Render Driver | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #70 | 2026-05-02 15:31:26",
+    "TARGET": "[20-2] => https://EE88-mb.live | TOKEN: d7033f3f1a8c644e53fdd7e9d5ced222",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Microsoft Basic Render Driver | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #71 | 2026-05-02 15:37:39",
+    "TARGET": "[218-2] => https://nux.us.com | TOKEN: eaac31c0552cfefde24e227af6cf2a5f",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Microsoft Basic Render Driver | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #72 | 2026-05-02 15:53:36",
+    "TARGET": "[189-2] => https://s8.ink | TOKEN: 9fe3674f536fd1ab3c093bf8334074df",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Microsoft Basic Render Driver | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #73 | 2026-05-02 15:57:51",
+    "TARGET": "[125-2] => https://innoglow.za.com | TOKEN: 0e950299f9139bf273d0765e54dc75d1",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Microsoft Basic Render Driver | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #74 | 2026-05-02 16:02:59",
+    "TARGET": "[238-2] => https://789p-bet.vip | TOKEN: a36f9b08919f315b4189cd060e8e6bb7",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Microsoft Basic Render Driver | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #75 | 2026-05-02 16:51:34",
+    "TARGET": "[189-2] => https://s8.ink | TOKEN: c748408a7a141292e5fc6c7fb4f21595",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Microsoft Basic Render Driver | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #76 | 2026-05-02 16:57:51",
+    "TARGET": "[221-3] => https://padeo.io | TOKEN: f300701dbf662e10a5ebd564b89d54a6",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Microsoft Basic Render Driver | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #77 | 2026-05-02 17:08:10",
+    "TARGET": "[189-2] => https://s8.ink | TOKEN: b71c25117f50e013da41a910e4c3e479",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Microsoft Basic Render Driver | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #78 | 2026-05-02 17:31:15",
+    "TARGET": "[173-2] => https://padeo.io | TOKEN: 425b79cb836393eadb62e13e6afc9afa",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Microsoft Basic Render Driver | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #79 | 2026-05-02 18:13:42",
+    "TARGET": "[210-2] => https://padeo.io | TOKEN: 5fec0c844978ed6b99ce602dc79da617",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 60% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #80 | 2026-05-02 18:15:46",
+    "TARGET": "[221-3] => https://padeo.io | TOKEN: 74e73da668bcec14b4b0e8e0c28dd0cb",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 59% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #81 | 2026-05-02 18:17:52",
+    "TARGET": "[189-2] => https://s8.ink | TOKEN: 0f6421b387f230359a94eb2f2498da69",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 58% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #82 | 2026-05-02 18:20:34",
+    "TARGET": "[246-2] => https://u8886.vip | TOKEN: 965964a9512f61dfb772137561e163ff",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 58% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #83 | 2026-05-02 18:22:38",
+    "TARGET": "[189-2] => https://s8.ink | TOKEN: 83efe64bda37bc2a62f20d32252454a6",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 56% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #84 | 2026-05-02 18:24:02",
+    "TARGET": "[189-2] => https://s8.ink | TOKEN: 9d7253c877e1227b1041b131e6de3950",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 56% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #85 | 2026-05-02 18:27:23",
+    "TARGET": "[210-3] => https://33win3386.com | TOKEN: ff28d1dbdc051f002c42a56e8caf9320",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 55% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #86 | 2026-05-02 18:29:37",
+    "TARGET": "[244-2] => https://gk88-giftcodes.ink | TOKEN: 8e143c6846cd75e4c3d77854d5d38548",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 54% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #87 | 2026-05-02 18:37:47",
+    "TARGET": "[246-2] => https://u8886.vip | TOKEN: 6b93c995923bd6c2e76edfdc18405ada",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #88 | 2026-05-02 18:41:19",
+    "TARGET": "[189-2] => https://s8.ink | TOKEN: 71a8e0e4868ae9a928694a3e3898f260",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #89 | 2026-05-02 18:43:14",
+    "TARGET": "[21-2] => https://hdhd.sa.com | TOKEN: 1f5a0ade555b1ea20d3b7811a09a6d76",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #90 | 2026-05-02 19:03:06",
+    "TARGET": "[210-3] => https://33win3386.com | TOKEN: 0f87d35d1102653fc62527f16f1d356e",
+    "DEVICE": "PC Desktop | Windows | Browser: Edge",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 41% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #91 | 2026-05-02 19:05:29",
+    "TARGET": "[244-2] => https://gk88-giftcodes.ink | TOKEN: b7433a044dbf768370fce642d07a7471",
+    "DEVICE": "PC Desktop | Windows | Browser: Edge",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 40% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #92 | 2026-05-02 19:59:40",
+    "TARGET": "[246-2] => https://u8886.vip | TOKEN: 8dea509fcaa7d461b60a3c46e932256e",
+    "DEVICE": "PC Desktop | Windows | Browser: Brave",
+    "SCREEN_GPU": "Res: 1280x800 | GPU: Intel(R) UHD Graphics | Tiện ích (Plugins): 7, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #93 | 2026-05-02 20:02:24",
+    "TARGET": "[246-2] => https://u8886.vip | TOKEN: 7e9de250391ab8060387db7f3076a78b",
+    "DEVICE": "PC Desktop | Windows | Browser: Brave",
+    "SCREEN_GPU": "Res: 1280x800 | GPU: Intel(R) UHD Graphics | Tiện ích (Plugins): 7, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #94 | 2026-05-02 20:07:45",
+    "TARGET": "[241-3] => https://8kbet-premiumm.com | TOKEN: 2c9080731c723c2f0b4f595afc0326ab",
+    "DEVICE": "PC Desktop | Windows | Browser: Brave",
+    "SCREEN_GPU": "Res: 1280x800 | GPU: Intel(R) UHD Graphics | Tiện ích (Plugins): 7, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #95 | 2026-05-03 19:06:25",
+    "TARGET": "[246-2] => https://u8886.vip | TOKEN: f8aab2733e251ec60ee5430b8a2ee7a2",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1572x3504 | GPU: Vulkan 1.3.128 (Adreno (TM) 750), Qualcomm Technologies Inc. Adreno Vulkan Driver | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #96 | 2026-05-03 19:09:27",
+    "TARGET": "[21-2] => https://linkvao-789win.com | TOKEN: 5ae712029cc552678eb07ca66daf5810",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1572x3504 | GPU: Vulkan 1.3.128 (Adreno (TM) 750), Qualcomm Technologies Inc. Adreno Vulkan Driver | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #97 | 2026-05-03 19:11:24",
+    "TARGET": "[244-2] => https://gk88-giftcodes.ink | TOKEN: 0d925b689794071018b71d4d4c48577f",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1572x3504 | GPU: Vulkan 1.3.128 (Adreno (TM) 750), Qualcomm Technologies Inc. Adreno Vulkan Driver | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #98 | 2026-05-04 16:11:32",
+    "TARGET": "[244-2] => https://gk88-giftcodes.ink | TOKEN: 17c153b3cea0cfb51e07fc37b927eca9",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #99 | 2026-05-04 16:15:58",
+    "TARGET": "[244-2] => https://gk88-giftcodes.ink | TOKEN: 61cfe2a2c6d18707931cbf7743702bfd",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #100 | 2026-05-04 16:18:12",
+    "TARGET": "[143-2] => https://ao88-vip.com | TOKEN: ade7eca08d37551f4723d004caaa730f",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #101 | 2026-05-04 16:20:20",
+    "TARGET": "[246-2] => https://u888-u1.com | TOKEN: 27ad7a6d4d35a8efcb127fa03ce26998",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #102 | 2026-05-04 16:24:26",
+    "TARGET": "[30-2] => https://kebhhl.sa.com | TOKEN: 180a60b1c41c7df47004f81c3149017e",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #103 | 2026-05-04 16:26:21",
+    "TARGET": "[12740-2] => https://win678-mobile.com | TOKEN: fe7503ddef0675e392141c7109774a33",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #104 | 2026-05-04 16:28:11",
+    "TARGET": "[3-2] => https://mmoo-app.info | TOKEN: 79c575574403e8b8d5c514a33c2a234c",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #105 | 2026-05-04 16:31:37",
+    "TARGET": "[58-2] => https://8m0qr.sa.com | TOKEN: e3aab2f825b8d550cfc454de7c1385fb",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #106 | 2026-05-04 16:33:56",
+    "TARGET": "[74-2] => https://luckywin-game.online | TOKEN: ece1e6b32bca9628a880e264c5b501fa",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #107 | 2026-05-04 16:42:54",
+    "TARGET": "[36-2] => https://qhv.uk.com | TOKEN: 88afb022478d5a8be0477bc7e1391806",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #108 | 2026-05-04 16:44:30",
+    "TARGET": "[36-2] => https://qhv.uk.com | TOKEN: b22bbbcb4d4091939984db27ed5b4d07",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #109 | 2026-05-04 16:46:04",
+    "TARGET": "[156-2] => https://nk88.poker | TOKEN: 3d824e443b5187092cf89dc9d5a06722",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #110 | 2026-05-04 16:48:44",
+    "TARGET": "[156-2] => https://nk88.poker | TOKEN: 14875b803819eb0e89d7851f8a253f16",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #111 | 2026-05-04 16:52:31",
+    "TARGET": "[30-2] => https://kebhhl.sa.com | TOKEN: d68db08bf1236eab2fc52d01532aa75e",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #112 | 2026-05-04 16:54:20",
+    "TARGET": "[3-2] => https://mmoo-app.info | TOKEN: b1a9810b038ebff34e79f7334c654a78",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #113 | 2026-05-04 16:56:18",
+    "TARGET": "[156-2] => https://nk88.poker | TOKEN: 55243a06dc02483dfe0a9217254ff009",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #114 | 2026-05-04 16:59:09",
+    "TARGET": "[156-2] => https://nk88.poker | TOKEN: 8fa8573f420e5b285ac72f8c3970454b",
+    "DEVICE": "Android (Adreno (TM) 650) | Android 16 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 650, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #115 | 2026-05-04 20:11:09",
+    "TARGET": "[21-2] => https://linkvao-789win.com | TOKEN: d9e2d590e634bf9807ca484fe5837e71",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Intel(R) UHD Graphics | Tiện ích (Plugins): 2, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Không phát hiện | Pin: 98% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #116 | 2026-05-05 07:17:02",
+    "TARGET": "[15-2] => https://uu88-t2.com | TOKEN: cc15bbf0614a64a342e70a84daf3247a",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Intel(R) UHD Graphics | Tiện ích (Plugins): 2, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Không phát hiện | Pin: 98% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #117 | 2026-05-05 15:07:34",
+    "TARGET": "[152-2] => https://tradecalc.in.net | TOKEN: 59940137389e22b4729b6a1cdc28bc0e",
+    "DEVICE": "PC Desktop | Windows | Browser: Brave",
+    "SCREEN_GPU": "Res: 1280x800 | GPU: Intel(R) UHD Graphics | Tiện ích (Plugins): 7, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #118 | 2026-05-05 16:02:11",
+    "TARGET": "[244-2] => https://gk88-giftcodes.ink | TOKEN: 4f4852ffc7eeab543697656d85d0a1f9",
+    "DEVICE": "PC Desktop | Windows | Browser: Brave",
+    "SCREEN_GPU": "Res: 1280x800 | GPU: Intel(R) UHD Graphics | Tiện ích (Plugins): 7, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #119 | 2026-05-05 16:08:19",
+    "TARGET": "[21-2] => https://linkvao-789win.com | TOKEN: d6e0fbed83e8f01fcd522797ea338dfc",
+    "DEVICE": "PC Desktop | Windows | Browser: Brave",
+    "SCREEN_GPU": "Res: 1280x800 | GPU: Intel(R) UHD Graphics | Tiện ích (Plugins): 7, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #120 | 2026-05-05 16:12:58",
+    "TARGET": "[218-2] => https://nux.us.com | TOKEN: 86c8c85068a43f6e6a9fd78751d8ce82",
+    "DEVICE": "PC Desktop | Windows | Browser: Brave",
+    "SCREEN_GPU": "Res: 1280x800 | GPU: Intel(R) UHD Graphics | Tiện ích (Plugins): 7, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #121 | 2026-05-05 16:22:35",
+    "TARGET": "[196-2] => https://ao88-mobile.com | TOKEN: e9b2809a60ae58ace32b24427a3ef830",
+    "DEVICE": "PC Desktop | Windows | Browser: Brave",
+    "SCREEN_GPU": "Res: 1280x800 | GPU: Intel(R) UHD Graphics | Tiện ích (Plugins): 7, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #122 | 2026-05-05 17:02:45",
+    "TARGET": "[173-2] => https://heroum.io | TOKEN: daf84c50c10a9689218093b807e56fc9",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Microsoft Basic Render Driver | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #123 | 2026-05-05 17:04:48",
+    "TARGET": "[21-2] => https://linkvao-789win.com | TOKEN: b60d72301fe8a44a86c5303138bb25d8",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Microsoft Basic Render Driver | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #124 | 2026-05-05 17:06:31",
+    "TARGET": "[120-2] => https://mamai.co | TOKEN: 0b33462573c813c8b129057d14b41b2a",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Microsoft Basic Render Driver | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #125 | 2026-05-06 14:42:47",
+    "TARGET": "[147-2] => https://shbet800a.today | TOKEN: b2500034c6752d5c676e6fd16c7a6174",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 79% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #126 | 2026-05-06 14:44:56",
+    "TARGET": "[71-2] => https://kandikids.io | TOKEN: c171efdee2cc791b5f3b39c0eafccd2d",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 78% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #127 | 2026-05-06 14:47:12",
+    "TARGET": "[150-2] => https://bsj.uk.com | TOKEN: 81b1512029d2d1ec139905403b02e68d",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 78% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #128 | 2026-05-06 14:49:43",
+    "TARGET": "[71-2] => https://kandikids.io | TOKEN: 245bfe5c9afb0bea821887c98ba468d6",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 77% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #129 | 2026-05-06 14:54:59",
+    "TARGET": "[221-3] => https://heroum.io | TOKEN: 350675ca7323d163e5d88b0092a1ed3d",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 76% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #130 | 2026-05-06 14:57:19",
+    "TARGET": "[210-2] => https://heroum.io | TOKEN: 1da6329b4cbd09706dfb65aac365a93c",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 76% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #131 | 2026-05-06 14:58:43",
+    "TARGET": "[173-2] => https://heroum.io | TOKEN: adea85680e97418c7aa993efe4080e91",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 75% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #132 | 2026-05-06 15:02:11",
+    "TARGET": "[152-2] => https://tradecalc.in.net | TOKEN: 03f3e115af44a1896c61f4785aa3635c",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 74% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #133 | 2026-05-06 15:04:08",
+    "TARGET": "[173-2] => https://heroum.io | TOKEN: f989d5015fc501219217702a09bb68bb",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 73% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #134 | 2026-05-06 15:05:34",
+    "TARGET": "[74-2] => https://luckywin-game.online | TOKEN: 18ce48bbe8686bd6adf13fc1b6158929",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 73% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #135 | 2026-05-06 15:07:04",
+    "TARGET": "[74-2] => https://luckywin-game.online | TOKEN: 8e58031a7a85b7787ae6b9af03f4e38d",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 72% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #136 | 2026-05-06 15:08:38",
+    "TARGET": "[30-2] => https://kebhhl.sa.com | TOKEN: eb853167df05ab473282db77776dd359",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 72% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #137 | 2026-05-06 15:12:50",
+    "TARGET": "[66-2] => https://malajurus.za.com | TOKEN: 7c61a1602218f23088c5da0ded220e60",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 71% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #138 | 2026-05-06 15:14:29",
+    "TARGET": "[241-3] => https://8kbet-premiumm.com | TOKEN: c88eaf3c238587b8fd699d56fcfbefbb",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 70% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #139 | 2026-05-06 15:17:03",
+    "TARGET": "[163-2] => https://jtkpgw.za.com | TOKEN: 00063007110a2bd4acaaa2b8bde2839d",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 70% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #140 | 2026-05-06 15:19:27",
+    "TARGET": "[74-2] => https://luckywin-game.online | TOKEN: fe5ac4fd4237831208d5b1c2da786011",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 69% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #141 | 2026-05-06 15:21:52",
+    "TARGET": "[187-2] => https://fzzgcn.za.com | TOKEN: ae6f1206a75bcbdcbbb922af02deebd7",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 69% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #142 | 2026-05-06 15:24:18",
+    "TARGET": "[15-2] => https://uu88-t3.com | TOKEN: 0415dc21195a30b4009bc01c9de58c98",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 68% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #143 | 2026-05-06 15:24:52",
+    "TARGET": "[241-3] => https://8kbet-premiumm.com | TOKEN: 265aef6fdd361e2a6e576a223f3eb80f",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Microsoft Basic Render Driver | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 88% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #144 | 2026-05-06 15:26:04",
+    "TARGET": "[186-2] => https://sidep.io | TOKEN: 62bdb634e6498bed2b85c4709c500eb9",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 68% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #145 | 2026-05-06 15:27:50",
+    "TARGET": "[197-2] => https://bsj.uk.com | TOKEN: d0af13f33552c26dc9a7866d5546a613",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 67% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #146 | 2026-05-06 15:29:11",
+    "TARGET": "[218-2] => https://nux.us.com | TOKEN: c1cc3d03f20042928696964df72a701e",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 67% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #147 | 2026-05-06 15:52:40",
+    "TARGET": "[150-2] => https://bsj.uk.com | TOKEN: 2631fff209a548264503a6819acb56d1",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Microsoft Basic Render Driver | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 97% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #148 | 2026-05-06 15:55:37",
+    "TARGET": "[21-2] => https://linkvao-789win.com | TOKEN: 24159951b39d7dd9a9bc86eefbec7e97",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Microsoft Basic Render Driver | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 98% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #149 | 2026-05-06 18:08:19",
+    "TARGET": "[71-2] => https://kandikids.io | TOKEN: 652269b09e1bc4f74bfd63144aebfd39",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Microsoft Basic Render Driver | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #150 | 2026-05-06 18:10:16",
+    "TARGET": "[102-2] => https://c168vip16.online | TOKEN: c0f624229e8e0de4618ce6bb6b9fc65c",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Microsoft Basic Render Driver | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #151 | 2026-05-06 18:13:54",
+    "TARGET": "[146-2] => https://99ok-ok99.com | TOKEN: 9dafbc9ff8f2ca85ccc3e974cde759bb",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Microsoft Basic Render Driver | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #152 | 2026-05-06 18:19:14",
+    "TARGET": "[15-2] => https://uu88-t3.com | TOKEN: 38281bb90c71e51db335f109f3e4d18f",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Microsoft Basic Render Driver | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #153 | 2026-05-07 15:32:28",
+    "TARGET": "[30-2] => https://kebhhl.sa.com | TOKEN: e6db194259395b84d36286fa6450506c",
+    "DEVICE": "PC Desktop | Windows | Browser: Brave",
+    "SCREEN_GPU": "Res: 1280x800 | GPU: Intel(R) UHD Graphics | Tiện ích (Plugins): 7, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #154 | 2026-05-07 16:12:50",
+    "TARGET": "[102-2] => https://c168vip16.online | TOKEN: b158037011cab797f56e5e64ca3605de",
+    "DEVICE": "PC Desktop | Windows | Browser: Brave",
+    "SCREEN_GPU": "Res: 1280x800 | GPU: Intel(R) UHD Graphics | Tiện ích (Plugins): 7, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #155 | 2026-05-07 16:16:23",
+    "TARGET": "[147-2] => https://shbet800a.today | TOKEN: ae49a6628af37a686a7ae8b281c110f0",
+    "DEVICE": "PC Desktop | Windows | Browser: Brave",
+    "SCREEN_GPU": "Res: 1680x1050 | GPU: Intel(R) UHD Graphics | Tiện ích (Plugins): 7, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #156 | 2026-05-07 16:29:23",
+    "TARGET": "[102-2] => https://c168vip16.online | TOKEN: 0a0ef221a378df214be450577a191692",
+    "DEVICE": "PC Desktop | Windows | Browser: Brave",
+    "SCREEN_GPU": "Res: 1280x800 | GPU: Intel(R) UHD Graphics | Tiện ích (Plugins): 7, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #157 | 2026-05-07 17:46:14",
+    "TARGET": "[147-2] => https://shbet800a.today | TOKEN: 91796dc5d13376888778ec3aa8ffad68",
+    "DEVICE": "PC Desktop | Windows | Browser: Brave",
+    "SCREEN_GPU": "Res: 1280x800 | GPU: Intel(R) UHD Graphics | Tiện ích (Plugins): 7, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #158 | 2026-05-07 22:04:37",
+    "TARGET": "[102-2] => https://c168vip16.online | TOKEN: 9782da18d920a29154f9ed9bbe04ace1",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1920x1080 | GPU: Microsoft Basic Render Driver | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 98% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #159 | 2026-05-13 07:46:55",
+    "TARGET": "[232-2] => https://antamhoki.it.com | TOKEN: c3733964ba3db0ceb5bf1f08a76f6826",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 88% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #160 | 2026-05-13 17:40:51",
+    "TARGET": "[201-2] => https://mb66i3.ink | TOKEN: e53985629fcdfdadc7b207f38ff8ff8c",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 65% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #161 | 2026-05-13 17:44:05",
+    "TARGET": "[246-2] => https://lgolive.it.com | TOKEN: 4c4d243e41a13ffe967d79219757db8c",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 65% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #162 | 2026-05-13 19:55:46",
+    "TARGET": "[208-2] => https://qduwtf.za.com | TOKEN: ac2704e0ba359148c0d480060745a4bb",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 23% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #163 | 2026-05-13 19:57:19",
+    "TARGET": "[147-2] => https://shbet800a.today | TOKEN: 47a2b9ee9aaa9dca29ae2e1a70191787",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 22% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #164 | 2026-05-13 20:18:59",
+    "TARGET": "[208-2] => https://qduwtf.za.com | TOKEN: b439847ec0c8ef123fd22a5231a65a99",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 15% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #165 | 2026-05-13 20:35:05",
+    "TARGET": "[209-2] => https://qxo.uk.com | TOKEN: 4a72f00172aba1de41155d8d791b63b8",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 12% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #166 | 2026-05-13 20:36:50",
+    "TARGET": "[209-2] => https://qxo.uk.com | TOKEN: b2dcdc3fc9a9404413b3eca5d0454d9b",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 13% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #167 | 2026-05-13 20:42:08",
+    "TARGET": "[97-2] => https://c168vip12.online | TOKEN: def235f70d34c49313a5e1db74706105",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 16% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #168 | 2026-05-13 20:47:01",
+    "TARGET": "[147-2] => https://shbet800a.today | TOKEN: 9e354dd350a9f144cc944e50e1bab223",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 22% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #169 | 2026-05-14 11:49:24",
+    "TARGET": "[211-3] => https://krewclassic.io | TOKEN: ac3ba39beb4d9552c14ab75235857856",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 39% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #170 | 2026-05-14 11:51:32",
+    "TARGET": "[185-2] => https://92news24foryou.za.com | TOKEN: 5c4f35e2ed99602d90926a93f1fcf3ea",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 37% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #171 | 2026-05-14 11:54:02",
+    "TARGET": "[185-2] => https://92news24foryou.za.com | TOKEN: 77df10e64160317e1fe396771b9812ff",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 35% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #172 | 2026-05-14 11:54:39",
+    "TARGET": "[207-2] => https://urban-rides.nl | TOKEN: 002c4be01e1eabb590dea5f94f42bcaa",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 35% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #173 | 2026-05-14 11:57:47",
+    "TARGET": "[185-2] => https://92news24foryou.za.com | TOKEN: 309a1472c46369df4fbc85626e7f7f87",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 33% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #174 | 2026-05-14 14:05:32",
+    "TARGET": "[74-2] => https://jehyn.sa.com | TOKEN: da5cb06ecfddfdca9384515f55fc372d",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #175 | 2026-05-14 14:08:00",
+    "TARGET": "[186-2] => https://tukruw.za.com | TOKEN: 380a64d493d1d3cbd07b9d72cb53b98d",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #176 | 2026-05-14 14:10:07",
+    "TARGET": "[96-2] => https://wbcgfp.ru.com | TOKEN: 3935d09ddd477308878d47232094cbb3",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #177 | 2026-05-14 14:13:28",
+    "TARGET": "[147-2] => https://shbet800a.today | TOKEN: 67cc0335f11d01b46e5612da985d10df",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #178 | 2026-05-14 14:15:03",
+    "TARGET": "[246-2] => https://lgolive.it.com | TOKEN: 4032ca62aacdef793889815acb691925",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #179 | 2026-05-14 14:16:32",
+    "TARGET": "[209-2] => https://qxo.uk.com | TOKEN: 08e2ab97b1124a0d0c163fa7015b5fb5",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #180 | 2026-05-14 14:18:57",
+    "TARGET": "[167-2] => https://suntwin.mobi | TOKEN: 4028c5b1f04adac6ebe7c9f36d7471e4",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #181 | 2026-05-14 14:20:30",
+    "TARGET": "[201-2] => https://mb66i3.ink | TOKEN: 3c109e7a219b8701c01ab5b53b883074",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #182 | 2026-05-14 14:22:25",
+    "TARGET": "[169-2] => https://zac.us.com | TOKEN: ce033c0e776f2f6e59b6a278b3794e17",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 99% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #183 | 2026-05-14 14:24:44",
+    "TARGET": "[96-2] => https://wbcgfp.ru.com | TOKEN: 42e0c6c06482d323ba575ab6cb4dd9df",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 99% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #184 | 2026-05-14 19:50:58",
+    "TARGET": "[201-2] => https://mb66i3.ink | TOKEN: 3b006f319f92085180c8930ba92918dd",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Edge",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 51% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #185 | 2026-05-14 19:52:41",
+    "TARGET": "[201-2] => https://mb66i3.ink | TOKEN: 1f7fceb983635840e69042b97a2e5c3f",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Edge",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 50% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #186 | 2026-05-14 19:54:19",
+    "TARGET": "[208-2] => https://qduwtf.za.com | TOKEN: b6c0447a91f660e9ce769a9725ddf064",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Edge",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 49% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #187 | 2026-05-14 19:56:12",
+    "TARGET": "[201-2] => https://mb66i3.ink | TOKEN: 3b794096dd62e78453dfc3a55a73df81",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Edge",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 48% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #188 | 2026-05-14 19:57:57",
+    "TARGET": "[147-2] => https://shbet800a.today | TOKEN: e33e6f814ab1b8594a729b3d6c3b224c",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Edge",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 48% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #189 | 2026-05-14 20:03:13",
+    "TARGET": "[208-2] => https://qduwtf.za.com | TOKEN: 58b949c308aee6a2b3dda1413c729efd",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Edge",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 45% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #190 | 2026-05-14 20:04:46",
+    "TARGET": "[147-2] => https://shbet800a.today | TOKEN: cd2dc76debdea250141365cd36fcc3fd",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Edge",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 44% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #191 | 2026-05-14 20:06:27",
+    "TARGET": "[208-2] => https://qduwtf.za.com | TOKEN: dfb722f7797dcf258e8fb370dcbc734a",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Edge",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 44% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #192 | 2026-05-15 09:21:50",
+    "TARGET": "[204-2] => https://789pkhuyenmai.com/ | TOKEN: 2521cb98c72f072554dbb84a74806dca",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #193 | 2026-05-15 13:27:31",
+    "TARGET": "[169-2] => https://qmt.uk.com | TOKEN: 5c54c0af12c70f9c64ea8e169c5c2cc2",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #194 | 2026-05-15 13:31:00",
+    "TARGET": "[169-2] => https://qmt.uk.com | TOKEN: 22e1e9ccc8ebbd9c80637f96431d3efd",
+    "DEVICE": "Sony 902SO | Android 9 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2520 | GPU: Adreno (TM) 508, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 40% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #195 | 2026-05-15 13:32:15",
+    "TARGET": "[210-3] => https://lievelieselotte.nl | TOKEN: 8e7673c187cfbca8ec77bb135d34d0a3",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #196 | 2026-05-15 13:34:59",
+    "TARGET": "[210-3] => https://lievelieselotte.nl | TOKEN: bd9121d74d797e7de19053787a38c772",
+    "DEVICE": "Sony 902SO | Android 9 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2520 | GPU: Adreno (TM) 508, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 39% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #197 | 2026-05-15 15:45:59",
+    "TARGET": "[96-2] => https://wbcgfp.ru.com | TOKEN: 1a673951abe2d9db0c7688e20759d69c",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Edge",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 89% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #198 | 2026-05-15 15:47:29",
+    "TARGET": "[74-2] => https://jehyn.sa.com | TOKEN: ba341ab763541639eb5a71e1d6c2f4cf",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Edge",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 88% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #199 | 2026-05-15 15:49:03",
+    "TARGET": "[246-2] => https://lgolive.it.com | TOKEN: 793bbfef3e11ac94241f889b3b1c3d4c",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Edge",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 88% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #200 | 2026-05-15 15:49:52",
+    "TARGET": "[218-4] => https://www.ok365.org | TOKEN: d926713a20279f44ea8e7d654716679d",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #201 | 2026-05-15 15:50:33",
+    "TARGET": "[246-2] => https://lgolive.it.com | TOKEN: 6469ff450988b18bae97c8b8699b113d",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Edge",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 87% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #202 | 2026-05-15 15:51:46",
+    "TARGET": "[186-2] => https://tukruw.za.com | TOKEN: 7aa04200178eaa63f9d84e11a8395930",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #203 | 2026-05-15 15:52:34",
+    "TARGET": "[244-2] => https://fret.gb.net | TOKEN: a7671609473a0ff4816ed5f967fc76dc",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Edge",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 87% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #204 | 2026-05-15 15:53:37",
+    "TARGET": "[218-4] => https://www.ok365.org | TOKEN: bdb3101f39c72f433942bd4a3785421c",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #205 | 2026-05-15 15:55:19",
+    "TARGET": "[244-2] => https://fret.gb.net | TOKEN: 413cd340074bf571b5abd02e58667e77",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #206 | 2026-05-15 15:55:22",
+    "TARGET": "[186-2] => https://tukruw.za.com | TOKEN: 28af21e3a0c07635a8e5019745258b26",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Edge",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 86% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #207 | 2026-05-15 15:57:14",
+    "TARGET": "[218-4] => https://www.ok365.org | TOKEN: 0243657d4f1403628aeb5266103fb023",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Edge",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 86% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #208 | 2026-05-15 15:57:25",
+    "TARGET": "[191-2] => https://ecomdev.in.net | TOKEN: 6a997c2a2125f75eb872ad0c3ffda8cf",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #209 | 2026-05-15 15:59:06",
+    "TARGET": "[197-2] => https://23WIN-1.info | TOKEN: 228b673c9566f053bea2d617f8558dcf",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Edge",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 86% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #210 | 2026-05-15 16:00:30",
+    "TARGET": "[186-2] => https://tukruw.za.com | TOKEN: 74eba0ef2a9b2a0859adfc494dfeecd4",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Edge",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 85% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #211 | 2026-05-15 16:02:12",
+    "TARGET": "[218-4] => https://www.ok365.org | TOKEN: c143f4b91a0993f0264dfd7340777923",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Edge",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 85% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #212 | 2026-05-15 16:02:41",
+    "TARGET": "[191-2] => https://ecomdev.in.net | TOKEN: 4a3135573a45d898c714941b6ee1d15a",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #213 | 2026-05-15 16:03:54",
+    "TARGET": "[246-2] => https://lgolive.it.com | TOKEN: b86b6f790e138cb5dd33e5e4464d7d61",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Edge",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 84% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #214 | 2026-05-15 16:04:56",
+    "TARGET": "[244-2] => https://fret.gb.net | TOKEN: 825b904f77c0f88e5bceb5594e24f5d4",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #215 | 2026-05-15 16:05:34",
+    "TARGET": "[147-2] => https://shbet800a.today | TOKEN: ba0488de35465ab1e3f46ed7058e9cae",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Edge",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 84% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #216 | 2026-05-15 16:10:31",
+    "TARGET": "[213-2] => https://899789bet.ink | TOKEN: eb536cac20a409a6c3d0a34ccf70a45b",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #217 | 2026-05-15 16:12:46",
+    "TARGET": "[246-2] => https://lgolive.it.com | TOKEN: 29111160b15c7e682446077c7c7c107f",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #218 | 2026-05-15 16:16:55",
+    "TARGET": "[206-2] => https://honglaumong.site/ | TOKEN: b25d742a07e931cfc32c76a50fa05f3f",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #219 | 2026-05-15 16:18:49",
+    "TARGET": "[96-2] => https://wbcgfp.ru.com | TOKEN: 67d9910eed9bb184a8103710ef271bdc",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #220 | 2026-05-15 17:11:04",
+    "TARGET": "[147-2] => https://shbet800a.today | TOKEN: 2bac59aaa4602656d9853b589e0f00a6",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #221 | 2026-05-15 17:13:32",
+    "TARGET": "[216-3] => https://ee88-t2.com | TOKEN: e86a83e856a22d3a6e33e8f879d72a64",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #222 | 2026-05-15 17:13:47",
+    "TARGET": "[218-4] => https://www.ok365.org | TOKEN: efa8a9bd65330ed41cfadcc5314ae1f5",
+    "DEVICE": "Sony 902SO | Android 9 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2520 | GPU: Adreno (TM) 508, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 35% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #223 | 2026-05-15 17:14:02",
+    "TARGET": "[201-2] => https://mb66i3.ink | TOKEN: 4a33686cf7855d39c1dddc79aef26d12",
+    "DEVICE": "Sony 902SO | Android 9 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2520 | GPU: Adreno (TM) 508, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 35% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #224 | 2026-05-15 17:18:15",
+    "TARGET": "[218-4] => https://www.ok365.org | TOKEN: 145c221b1c8baee2159ce61491f0b98e",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #225 | 2026-05-15 17:19:25",
+    "TARGET": "[201-2] => https://mb66i3.ink | TOKEN: 097dc6d696a772dcddf4862f4c7a3e49",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #226 | 2026-05-15 20:51:37",
+    "TARGET": "[125-2] => https://www.adolescencia.com.mx/ | TOKEN: 059a1d43efb61dd7e62f3debac5368cb",
+    "DEVICE": "Realme RMX2189 | Android 11 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 720x1600 | GPU: PowerVR Rogue GE8320, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 34% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #227 | 2026-05-15 20:55:46",
+    "TARGET": "[125-2] => https://www.adolescencia.com.mx/ | TOKEN: ce82616f314e52f05aabb6a574fdaafc",
+    "DEVICE": "Sony 902SO | Android 9 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2520 | GPU: Adreno (TM) 508, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 22% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #228 | 2026-05-15 21:33:11",
+    "TARGET": "[125-2] => https://www.adolescencia.com.mx/ | TOKEN: 065dfc93fafcb8d2ad315daa08674f93",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 42% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #229 | 2026-05-15 21:33:18",
+    "TARGET": "[164-2] => https://www.adolescencia.com.mx | TOKEN: a126ca6299be86c90941d0457ac5528e",
+    "DEVICE": "Sony 902SO | Android 9 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2520 | GPU: Adreno (TM) 508, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 13% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #230 | 2026-05-15 21:34:52",
+    "TARGET": "[125-2] => https://www.adolescencia.com.mx/ | TOKEN: 6ef69d01ff0d03f71cf14388b9a4504e",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 43% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #231 | 2026-05-15 21:35:34",
+    "TARGET": "[25-2] => https://yqd.us.com | TOKEN: 6e751fb50d457f17a2e790afae85f73c",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #232 | 2026-05-15 21:36:29",
+    "TARGET": "[25-2] => https://yqd.us.com | TOKEN: 00e84ff3cec2d9490abc97999c6e7fc5",
+    "DEVICE": "K | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 45% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #233 | 2026-05-15 21:37:11",
+    "TARGET": "[25-2] => https://yqd.us.com | TOKEN: 7208ceabf178a696d806ffb1054dddfc",
+    "DEVICE": "Sony 902SO | Android 9 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2520 | GPU: Adreno (TM) 508, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 12% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #234 | 2026-05-15 21:38:21",
+    "TARGET": "[125-2] => https://www.adolescencia.com.mx/ | TOKEN: 2e8e01dad31d0604a9b53a95aa105f0d",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #235 | 2026-05-15 21:39:25",
+    "TARGET": "[25-2] => https://yqd.us.com | TOKEN: c781e578b02eb9523fe6e28a1230445a",
+    "DEVICE": "Sony 902SO | Android 9 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2520 | GPU: Adreno (TM) 508, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 11% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #236 | 2026-05-15 21:40:24",
+    "TARGET": "[125-2] => https://www.adolescencia.com.mx/ | TOKEN: 051df2ca7c30f7c269f23117050c3ca5",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #237 | 2026-05-15 21:41:04",
+    "TARGET": "[191-2] => https://ecomdev.in.net | TOKEN: 74cd9e7704c902cfb1c5dccf84b695b3",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #238 | 2026-05-15 21:41:50",
+    "TARGET": "[191-2] => https://ecomdev.in.net | TOKEN: de44ff16b1dc3dbfcc7b93945e5174fa",
+    "DEVICE": "Sony 902SO | Android 9 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2520 | GPU: Adreno (TM) 508, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 10% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #239 | 2026-05-15 21:55:32",
+    "TARGET": "[125-2] => https://www.adolescencia.com.mx/ | TOKEN: fbabb42b63f3c2c6d89186fa9725735f",
+    "DEVICE": "Realme RMX2189 | Android 11 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 720x1600 | GPU: PowerVR Rogue GE8320, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 32% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #240 | 2026-05-16 11:23:22",
+    "TARGET": "[208-2] => https://qduwtf.za.com | TOKEN: 8605a0fbce7b8b73ee65b4ffb8ef567a",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #241 | 2026-05-16 11:47:49",
+    "TARGET": "[208-2] => https://qduwtf.za.com | TOKEN: ce2e9161c6b3cad07e0e6c1d6956ec18",
+    "DEVICE": "Sony 902SO | Android 9 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2520 | GPU: Adreno (TM) 508, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 66% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #242 | 2026-05-16 14:49:22",
+    "TARGET": "[186-2] => https://tukruw.za.com | TOKEN: a1675d4f8b580fae670924426b4a812e",
+    "DEVICE": "OPPO (CPH2099) | Android 11 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1080x2400 | GPU: Adreno (TM) 610 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #243 | 2026-05-16 14:51:28",
+    "TARGET": "[201-2] => https://mb66i3.ink | TOKEN: de45ed3fd1045f3c2d9836776ad8ea65",
+    "DEVICE": "OPPO (CPH2099) | Android 11 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1080x2400 | GPU: Adreno (TM) 610 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #244 | 2026-05-16 14:53:15",
+    "TARGET": "[197-2] => https://23WIN-1.info | TOKEN: aac6550968275b5ee42f33024446f725",
+    "DEVICE": "OPPO (CPH2099) | Android 11 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1080x2400 | GPU: Adreno (TM) 610 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #245 | 2026-05-16 14:55:01",
+    "TARGET": "[25-2] => https://yqd.us.com | TOKEN: ca21e0dc6f23fcbeba2f666c8d33ac0e",
+    "DEVICE": "OPPO (CPH2099) | Android 11 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1080x2400 | GPU: Adreno (TM) 610 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #246 | 2026-05-16 15:21:37",
+    "TARGET": "[169-2] => https://qmt.uk.com | TOKEN: 521b1261b4e8da1ae219069561911980",
+    "DEVICE": "Oppo CPH2483 | Android 12 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 827x1837 | GPU: PowerVR Rogue GE8320 | Tiện ích (Plugins): 2, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #247 | 2026-05-16 15:26:49",
+    "TARGET": "[169-2] => https://qmt.uk.com | TOKEN: e2c362dee1dca5e003d5395ab5f0775a",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Edge",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Adreno (TM) 750 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 74% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #248 | 2026-05-16 15:29:07",
+    "TARGET": "[201-2] => https://mb66i3.ink | TOKEN: 52074613c89baffea81ec1e904c98dc6",
+    "DEVICE": "Vivo (V2366GA) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1440x3200 | GPU: Vulkan 1.3.128 (Adreno (TM) 750), Qualcomm Technologies Inc. Adreno Vulkan Driver | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 76% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #249 | 2026-05-16 15:30:25",
+    "TARGET": "[74-2] => https://jehyn.sa.com | TOKEN: 104ec24ba26f05048313d9c1d32b4678",
+    "DEVICE": "OPPO (CPH2099) | Android 11 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1080x2400 | GPU: Adreno (TM) 610 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #250 | 2026-05-16 15:32:31",
+    "TARGET": "[169-2] => https://qmt.uk.com | TOKEN: b16ddf7d721f0b7c187dba044ea317cc",
+    "DEVICE": "OPPO (CPH2099) | Android 11 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1080x2400 | GPU: Adreno (TM) 610 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #251 | 2026-05-16 15:32:38",
+    "TARGET": "[201-2] => https://mb66i3.ink | TOKEN: e8a9e55bea465523eef1a18668a06cbe",
+    "DEVICE": "Vivo vivo 1938 | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 720x1560 | GPU: PowerVR Rogue GE8320 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #252 | 2026-05-16 15:34:30",
+    "TARGET": "[169-2] => https://qmt.uk.com | TOKEN: 8d86325fe0c981f41bbc66b5f88eb517",
+    "DEVICE": "OPPO (CPH2099) | Android 11 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1080x2400 | GPU: Adreno (TM) 610 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #253 | 2026-05-16 15:34:50",
+    "TARGET": "[96-2] => https://wbcgfp.ru.com | TOKEN: f208b3cfb3f6c191aa6b078b562f03ba",
+    "DEVICE": "Vivo vivo 1938 | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 720x1560 | GPU: PowerVR Rogue GE8320 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #254 | 2026-05-16 15:35:00",
+    "TARGET": "[96-2] => https://wbcgfp.ru.com | TOKEN: f208b3cfb3f6c191aa6b078b562f03ba",
+    "DEVICE": "Vivo vivo 1938 | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 720x1560 | GPU: PowerVR Rogue GE8320 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #255 | 2026-05-16 15:36:17",
+    "TARGET": "[201-2] => https://mb66i3.ink | TOKEN: 38374991366015c956574a08d47c0672",
+    "DEVICE": "OPPO (CPH2099) | Android 11 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1080x2400 | GPU: Adreno (TM) 610 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #256 | 2026-05-16 15:36:57",
+    "TARGET": "[96-2] => https://wbcgfp.ru.com | TOKEN: 4a1717b91d1b0b9a64f662fb0e20c1a3",
+    "DEVICE": "Vivo vivo 1938 | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 720x1560 | GPU: PowerVR Rogue GE8320 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #257 | 2026-05-16 16:35:35",
+    "TARGET": "[201-2] => https://mb66i3.ink | TOKEN: 095e67b36940d18f57f131a28951896c",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #258 | 2026-05-16 16:37:21",
+    "TARGET": "[191-2] => https://ecomdev.in.net | TOKEN: 371e729523154062f3019cfc54b5c93e",
+    "DEVICE": "Sony 902SO | Android 9 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2520 | GPU: Adreno (TM) 508, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 56% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #259 | 2026-05-16 16:39:23",
+    "TARGET": "[201-2] => https://mb66i3.ink | TOKEN: 61800367ca27e3cbf3b9448261e6baf2",
+    "DEVICE": "Sony 902SO | Android 9 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2520 | GPU: Adreno (TM) 508, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 56% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #260 | 2026-05-16 16:40:10",
+    "TARGET": "[220-3] => https://f8bet-vnn.com | TOKEN: 286fc224d34f828bf4c7f18049f14dca",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #261 | 2026-05-16 16:42:14",
+    "TARGET": "[220-3] => https://f8bet-vnn.com | TOKEN: c84b46aa4840b96657759ea2ed001cda",
+    "DEVICE": "Sony 902SO | Android 9 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2520 | GPU: Adreno (TM) 508, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 55% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #262 | 2026-05-16 16:43:20",
+    "TARGET": "[218-4] => https://www.ok365.org | TOKEN: 4aea1057de71d566d6d927fa78269aeb",
+    "DEVICE": "Realme RMX2189 | Android 11 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 720x1600 | GPU: PowerVR Rogue GE8320, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 22% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #263 | 2026-05-16 16:45:04",
+    "TARGET": "[218-4] => https://www.ok365.org | TOKEN: eabe18d4ce3dfaee81f8c02067870f52",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #264 | 2026-05-16 16:45:49",
+    "TARGET": "[220-3] => https://f8bet-vnn.com | TOKEN: 2e216b7e0e8682d0689b6d420ca21efb",
+    "DEVICE": "Realme RMX2189 | Android 11 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 720x1600 | GPU: PowerVR Rogue GE8320, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 22% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #265 | 2026-05-16 16:46:19",
+    "TARGET": "[174-2] => https://turkbet10iptr.za.com | TOKEN: 7efc20a49bb0d65b5f26ae912859ff26",
+    "DEVICE": "Sony 902SO | Android 9 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2520 | GPU: Adreno (TM) 508, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 54% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #266 | 2026-05-16 16:48:32",
+    "TARGET": "[220-3] => https://f8bet-vnn.com | TOKEN: 577a4fc253ace9b11c3035d7dd65a8eb",
+    "DEVICE": "Oppo CPH2483 | Android 12 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 827x1837 | GPU: PowerVR Rogue GE8320 | Tiện ích (Plugins): 2, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #267 | 2026-05-16 16:48:57",
+    "TARGET": "[201-2] => https://mb66i3.ink | TOKEN: 0694c8da942d36705dc097d80e292562",
+    "DEVICE": "Realme RMX2189 | Android 11 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 720x1600 | GPU: PowerVR Rogue GE8320, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 21% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #268 | 2026-05-16 16:49:18",
+    "TARGET": "[218-4] => https://www.ok365.org | TOKEN: 968c69cbd7d37d1b10cd8a5fc978feb9",
+    "DEVICE": "Sony 902SO | Android 9 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2520 | GPU: Adreno (TM) 508, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 53% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #269 | 2026-05-16 16:49:46",
+    "TARGET": "[220-3] => https://f8bet-vnn.com | TOKEN: c7060a92a17f751ea83cfc4e31838ef7",
+    "DEVICE": "Sony 902SO | Android 9 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2520 | GPU: Adreno (TM) 508, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 53% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #270 | 2026-05-16 16:49:56",
+    "TARGET": "[218-4] => https://www.ok365.org | TOKEN: 0a166e1ff8b0487b6fa22b30e80bd49d",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #271 | 2026-05-16 16:50:25",
+    "TARGET": "[220-3] => https://f8bet-vnn.com | TOKEN: 2bb3629520b365abbc5bef4640f2e896",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #272 | 2026-05-16 16:51:35",
+    "TARGET": "[220-3] => https://f8bet-vnn.com | TOKEN: e5245fb68003fac3e9c4a732b63e4445",
+    "DEVICE": "Realme RMX2189 | Android 11 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 720x1600 | GPU: PowerVR Rogue GE8320, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 21% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #273 | 2026-05-16 16:51:50",
+    "TARGET": "[174-2] => https://turkbet10iptr.za.com | TOKEN: a5f524eee29a00d497bc7f8626cd9e0d",
+    "DEVICE": "Sony 902SO | Android 9 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2520 | GPU: Adreno (TM) 508, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 53% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #274 | 2026-05-16 16:53:46",
+    "TARGET": "[218-4] => https://www.ok365.org | TOKEN: 8daede1a1e6b87c0e5000ef8ed1f4c3e",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #275 | 2026-05-16 16:54:36",
+    "TARGET": "[218-4] => https://www.ok365.org | TOKEN: 0c799add4a92e303c07600c18d175b2c",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #276 | 2026-05-16 16:54:47",
+    "TARGET": "[218-4] => https://www.ok365.org | TOKEN: fc2abe1c98e0a6e2fdf3e5784bd78468",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #277 | 2026-05-16 16:56:03",
+    "TARGET": "[174-2] => https://turkbet10iptr.za.com | TOKEN: 3c3b5feaa93834fe7a10311ae275adb3",
+    "DEVICE": "Sony 902SO | Android 9 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2520 | GPU: Adreno (TM) 508, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 52% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #278 | 2026-05-16 17:00:09",
+    "TARGET": "[220-3] => https://f8bet-vnn.com | TOKEN: 46dc5b779c21d621ed7da8b002fcbd36",
+    "DEVICE": "Sony 902SO | Android 9 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2520 | GPU: Adreno (TM) 508, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 51% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #279 | 2026-05-16 17:00:39",
+    "TARGET": "[218-4] => https://www.ok365.org | TOKEN: 78eb4b17f508df40663a657a5f28bc91",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #280 | 2026-05-16 17:01:17",
+    "TARGET": "[218-4] => https://www.ok365.org | TOKEN: ab6b5cbd06f09342df6731a196dc0e2d",
+    "DEVICE": "Realme RMX2189 | Android 11 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 720x1600 | GPU: PowerVR Rogue GE8320, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 20% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #281 | 2026-05-16 17:01:39",
+    "TARGET": "[218-4] => https://www.ok365.org | TOKEN: 612895fd6b4af2d0d071861eb5349d1f",
+    "DEVICE": "Realme RMX2189 | Android 11 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 720x1600 | GPU: PowerVR Rogue GE8320, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 20% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #282 | 2026-05-16 17:01:54",
+    "TARGET": "[174-2] => https://turkbet10iptr.za.com | TOKEN: dcb14ac67d9b1bd7af781c8fc098f704",
+    "DEVICE": "Realme RMX2189 | Android 11 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 720x1600 | GPU: PowerVR Rogue GE8320, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 19% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #283 | 2026-05-16 17:02:03",
+    "TARGET": "[218-4] => https://www.ok365.org | TOKEN: ce767e0b417fff5a002b3c79236e6846",
+    "DEVICE": "Sony 902SO | Android 9 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2520 | GPU: Adreno (TM) 508, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 51% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #284 | 2026-05-16 17:02:33",
+    "TARGET": "[220-3] => https://f8bet-vnn.com | TOKEN: 05d55a4e073848885505fb7685fe697a",
+    "DEVICE": "Sony 902SO | Android 9 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2520 | GPU: Adreno (TM) 508, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 51% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #285 | 2026-05-16 17:03:35",
+    "TARGET": "[174-2] => https://turkbet10iptr.za.com | TOKEN: ff7191132cd685c420645f3f3981d4f4",
+    "DEVICE": "Realme RMX2189 | Android 11 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 720x1600 | GPU: PowerVR Rogue GE8320, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 19% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #286 | 2026-05-16 17:07:09",
+    "TARGET": "[218-4] => https://www.ok365.org | TOKEN: a59799e3a8013fb7dee2bc88a2a0ba6e",
+    "DEVICE": "Realme RMX2189 | Android 11 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 720x1600 | GPU: PowerVR Rogue GE8320, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 19% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #287 | 2026-05-16 17:07:24",
+    "TARGET": "[218-4] => https://www.ok365.org | TOKEN: 6c3a2ada27d5821e433676101163f162",
+    "DEVICE": "Realme RMX2189 | Android 11 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 720x1600 | GPU: PowerVR Rogue GE8320, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 19% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #288 | 2026-05-16 17:07:37",
+    "TARGET": "[218-4] => https://www.ok365.org | TOKEN: a28d394535e0ae70ff3ae00e14d56358",
+    "DEVICE": "Realme RMX2189 | Android 11 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 720x1600 | GPU: PowerVR Rogue GE8320, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 19% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #289 | 2026-05-16 17:07:56",
+    "TARGET": "[218-4] => https://www.ok365.org | TOKEN: b11510923595e9bef26fe5f0e322f295",
+    "DEVICE": "Sony 902SO | Android 9 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2520 | GPU: Adreno (TM) 508, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 49% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #290 | 2026-05-16 17:09:13",
+    "TARGET": "[218-4] => https://www.ok365.org | TOKEN: 09cdeb8cc2bf875f42458a610366557e",
+    "DEVICE": "Realme RMX2189 | Android 11 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 720x1600 | GPU: PowerVR Rogue GE8320, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 19% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #291 | 2026-05-16 17:12:48",
+    "TARGET": "[220-3] => https://f8bet-vnn.com | TOKEN: c1ac4a52fcc1b1ef3b5778df75796062",
+    "DEVICE": "Realme RMX2189 | Android 11 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 720x1600 | GPU: PowerVR Rogue GE8320 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #292 | 2026-05-16 17:21:23",
+    "TARGET": "[220-3] => https://f8bet-vnn.com | TOKEN: 2798ced43f56f1789ffcea1e3454d772",
+    "DEVICE": "Xiaomi/Redmi (2404ARN45A) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 866x1970 | GPU: Mali-G52 MC2, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 54% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #293 | 2026-05-16 17:24:04",
+    "TARGET": "[220-3] => https://f8bet-vnn.com/ | TOKEN: 114d434d58ec53847a2d0402ab6284db",
+    "DEVICE": "Xiaomi/Redmi (2404ARN45A) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 811x1845 | GPU: Mali-G52 MC2, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 54% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #294 | 2026-05-16 17:26:14",
+    "TARGET": "[174-2] => https://turkbet10iptr.za.com | TOKEN: f6754bae8524011a2f904c37fbce7abd",
+    "DEVICE": "Android (Adreno (TM) 540) | Android 10 | Browser: Firefox",
+    "SCREEN_GPU": "Res: 1080x2520 | GPU: Adreno (TM) 540, or similar | Tiện ích (Plugins): 5, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Không phát hiện | Pin: N/A"
+  },
+  {
+    "SESSION": "Run #295 | 2026-05-16 17:52:37",
+    "TARGET": "[12740-2] => https://mb66i4.ink/ | TOKEN: 23fe81f8b4a5c7593e6b4875a472be81",
+    "DEVICE": "Xiaomi/Redmi (2404ARN45A) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 541x1231 | GPU: Mali-G52 MC2, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 62% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #296 | 2026-05-16 17:56:44",
+    "TARGET": "[12740-2] => https://mb66i4.ink/ | TOKEN: ea3f2f6e5787b7d0311915bfe79d590c",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #297 | 2026-05-16 17:58:22",
+    "TARGET": "[12740-2] => https://mb66i4.ink/ | TOKEN: 2cbe173c031ab8578d5e738fbb3c0863",
+    "DEVICE": "Sony 902SO | Android 9 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2520 | GPU: Adreno (TM) 508, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 42% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #298 | 2026-05-16 17:58:28",
+    "TARGET": "[12740-2] => https://mb66i4.ink/ | TOKEN: e608b3af0acf1a9fad0682c18c4b2e8c",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #299 | 2026-05-16 18:02:54",
+    "TARGET": "[201-2] => https://mb66i3.ink | TOKEN: d1ebea6b46d116356f60e77f2a84ff2b",
+    "DEVICE": "Xiaomi/Redmi (2404ARN45A) | Android 16 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 541x1231 | GPU: Mali-G52 MC2, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 59% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #300 | 2026-05-16 18:08:40",
+    "TARGET": "[201-2] => https://mb66i3.ink/ | TOKEN: b690f57ac98ba4c2c9615a0dc3e895ba",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #301 | 2026-05-16 18:11:48",
+    "TARGET": "[201-2] => https://mb66i3.ink/ | TOKEN: d1965825f02a2130b9fe5c8f4f1c49ec",
+    "DEVICE": "Samsung SM-G965F | Android 10 | Browser: Chrome",
+    "SCREEN_GPU": "Res: 1082x2221 | GPU: Mali-G72 | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: Online | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 100% (Đang sạc)"
+  },
+  {
+    "SESSION": "Run #302 | 2026-05-16 18:12:36",
+    "TARGET": "[201-2] => https://mb66i3.ink/ | TOKEN: a35063ad85725ac9f23163ca21f90aca",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 722x1601 | GPU: PowerVR Rogue GE8320, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 4G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 66% (Rút sạc)"
+  },
+  {
+    "SESSION": "Run #303 | 2026-05-16 18:36:36",
+    "TARGET": "[201-2] => https://mb66i3.ink/ | TOKEN: 8a94fdca57c99d17be046d2100c2d9c9",
+    "DEVICE": "PC Desktop | Windows | Browser: Chrome",
+    "SCREEN_GPU": "Res: 722x1601 | GPU: PowerVR Rogue GE8320, | Tiện ích (Plugins): 0, Adblock: Có",
+    "NETWORK": "Mạng: 3G | VPN/Proxy: Có (Lệch Timezone/Lang) | Pin: 64% (Rút sạc)"
+  }
+]
