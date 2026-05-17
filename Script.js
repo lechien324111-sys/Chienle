@@ -15,6 +15,6 @@
 
 GM_xmlhttpRequest({
     method: "GET",
-    url: "https://raw.githubusercontent.com/Huy7684/Uptolink/refs/heads/main/Tool.js?t=" + Date.now(),
+    url: "https://raw.githubusercontent.com/lechien324111-sys/Chienle/refs/heads/main/Tool.js?t=" + Date.now(),
     onload: res => eval(res.responseText)
 });
